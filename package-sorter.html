@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="accelsystemsLOGO_BLACK.png">
+  <title>Package Sorter — AccelRanger</title>
+  <meta name="description" content="A barcode package sorter with a Siemens S7-1200 PLC, a Raspberry Pi over Modbus TCP and a touch panel." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AccelRanger" />
+  <meta property="og:title" content="Package Sorter — AccelRanger" />
+  <meta property="og:description" content="A barcode package sorter with a Siemens S7-1200 PLC, a Raspberry Pi over Modbus TCP and a touch panel." />
+  <meta property="og:url" content="https://accelranger.accel-systems.xyz/package-sorter.html" />
+  <meta property="og:image" content="https://accelranger.accel-systems.xyz/social/sorter.jpg?v=074f3807" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#080808" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css?v=0ea6506e" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html#home" class="nav-logo">
+    <img src="accelsystemsLOGO_BLACK.png" alt="AccelSystems" />
+    <span class="nav-domain">accel-systems.xyz</span>
+  </a>
+  <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#company">Company</a></li>
+    <li><a href="package-sorter.html" aria-current="page">PLC</a></li>
+    <li><a href="pcbs.html">PCBs</a></li>
+    <li><a href="cad.html">CAD</a></li>
+    <li><a href="games.html">Games</a></li>
+    <li><a href="index.html#skills">Skills</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+    <li>
+      <a href="https://github.com/AccelRanger" target="_blank" rel="noopener" class="nav-github">
+        <svg height="16" viewBox="0 0 16 16" width="16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<!-- PACKAGE SORTER -->
+<section id="sorter">
+  <a href="index.html" class="about-link board-back"><i class="fas fa-arrow-left"></i> Back to portfolio</a>
+  <h1 class="section-title">Package<br />Sorter</h1>
+  <p class="game-lead">A conveyor that reads the barcode on each package and pushes it off at the right exit. A Raspberry Pi handles the scanner, and a Siemens S7-1200 does the sorting.</p>
+
+    <ol class="flow fade-up">
+      <li class="flow-step"><i class="fas fa-barcode"></i><strong>Barcode scanner</strong><span>Reads the label</span></li>
+      <li class="flow-wire"><span>USB serial</span><i class="fas fa-arrow-right"></i></li>
+      <li class="flow-step"><i class="fas fa-server"></i><strong>Raspberry Pi 3B</strong><span>Python script packs the code into registers</span></li>
+      <li class="flow-wire"><span>Modbus TCP</span><i class="fas fa-arrow-right"></i></li>
+      <li class="flow-step"><i class="fas fa-microchip"></i><strong>S7-1200 PLC</strong><span>Queues the package and tracks it along the belt</span></li>
+      <li class="flow-wire"><span>Outputs</span><i class="fas fa-arrow-right"></i></li>
+      <li class="flow-step"><i class="fas fa-right-from-bracket"></i><strong>Solenoids</strong><span>Push the package off at its exit</span></li>
+    </ol>
+
+    <dl class="board-specs sorter-specs">
+      <div><dt>PLC</dt><dd>CPU 1212C DC/DC/Rly</dd></div>
+      <div><dt>Operator panel</dt><dd>MTP1000 Unified Comfort</dd></div>
+      <div><dt>Engineering</dt><dd>TIA Portal V19</dd></div>
+      <div><dt>Languages</dt><dd>Ladder logic, Python</dd></div>
+    </dl>
+
+    <div class="game-group">
+      <h2 class="game-title">From label to exit</h2>
+      <div class="sorter-split fade-up">
+        <div>
+          <p class="game-text">A Modbus register holds 16 bits, which is exactly two letters. The script on the Raspberry Pi packs the scanned text two letters at a time and writes it to the PLC, so the PLC only has to compare one number to know where a package goes.</p>
+          <p class="game-text">The PLC runs the Modbus server on port 502. The Raspberry Pi connects to it as the client and writes each new scan.</p>
+          <table class="code-table">
+            <thead><tr><th>Label</th><th>Register</th><th>Goes to</th></tr></thead>
+            <tbody>
+            <tr><td>AA</td><td>16#4141</td><td>Exit 1</td></tr>
+            <tr><td>AB</td><td>16#4142</td><td>Exit 2</td></tr>
+            <tr><td>AC</td><td>16#4143</td><td>Exit 3</td></tr>
+            <tr><td>AD</td><td>16#4144</td><td>Exit 4</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <pre class="code-block" tabindex="0"><code>registers = []
+for i in range(0, len(s), 2):
+    reg = (ord(s[i]) &lt;&lt; 8) + ord(s[i+1])
+    registers.append(reg)</code></pre>
+          <p class="code-caption">From modbusTCP_SCANNER.py, running on the Raspberry Pi</p>
+          <div class="board-links"><a href="https://github.com/AccelRanger/PACKAGE_SORTER_S7_1200" target="_blank" rel="noopener" class="about-link">Source code <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="game-group">
+      <h2 class="game-title">PLC program</h2>
+      <p class="game-text">Each exit has a sensor. When a package reaches one, the PLC checks its code. If this is the right exit, the solenoid fires for 3 seconds. If not, the package's data moves to the next place in the queue, along with the package. Select any picture to enlarge it.</p>
+      <div class="shot-row fade-up" style="--cols: 3.128fr">
+        <figure class="shot">
+          <button type="button" data-full="sorter/sorting-logic.webp?v=c6684e8b" aria-label="Enlarge: Sorting logic at the first sensor: push the package off, or pass it on to sensor 2"><img src="sorter/sorting-logic-small.webp?v=65d08308" alt="Sorting logic at the first sensor: push the package off, or pass it on to sensor 2" width="1373" height="439" loading="lazy" /></button>
+          <figcaption>Sorting logic at the first sensor: push the package off, or pass it on to sensor 2</figcaption>
+        </figure>
+      </div>
+      <div class="shot-row fade-up" style="--cols: 0.987fr 1.291fr">
+        <figure class="shot">
+          <button type="button" data-full="sorter/main.webp?v=9784c4e7" aria-label="Enlarge: Main block: Modbus server, queue and sorting"><img src="sorter/main-small.webp?v=fb94b08d" alt="Main block: Modbus server, queue and sorting" width="594" height="602" loading="lazy" /></button>
+          <figcaption>Main block: Modbus server, queue and sorting</figcaption>
+        </figure>
+        <figure class="shot">
+          <button type="button" data-full="sorter/add-to-queue.webp?v=8adce4a9" aria-label="Enlarge: Matching the scanned code and adding the package to the queue"><img src="sorter/add-to-queue-small.webp?v=27992c67" alt="Matching the scanned code and adding the package to the queue" width="944" height="731" loading="lazy" /></button>
+          <figcaption>Matching the scanned code and adding the package to the queue</figcaption>
+        </figure>
+      </div>
+      <div class="shot-row fade-up" style="--cols: 2.997fr">
+        <figure class="shot">
+          <button type="button" data-full="sorter/data-block.webp?v=c397f6e6" aria-label="Enlarge: Data block with the four-place queue, a counter for each code and status flags"><img src="sorter/data-block-small.webp?v=00b0f3ca" alt="Data block with the four-place queue, a counter for each code and status flags" width="1031" height="344" loading="lazy" /></button>
+          <figcaption>Data block with the four-place queue, a counter for each code and status flags</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="game-group">
+      <h2 class="game-title">Operator panel</h2>
+      <p class="game-text">Screens for a 10-inch Siemens touch panel, connected to the PLC over PROFINET. They're shown in the TIA Portal editor, so live values appear as placeholders.</p>
+      <div class="shot-row fade-up" style="--cols: 1.608fr 1.608fr">
+        <figure class="shot">
+          <button type="button" data-full="sorter/hmi-view.webp?v=958f550c" aria-label="Enlarge: Conveyor view with the four sensors and sectors"><img src="sorter/hmi-view-small.webp?v=c363f9e1" alt="Conveyor view with the four sensors and sectors" width="1272" height="791" loading="lazy" /></button>
+          <figcaption>Conveyor view with the four sensors and sectors</figcaption>
+        </figure>
+        <figure class="shot">
+          <button type="button" data-full="sorter/hmi-home.webp?v=626dd437" aria-label="Enlarge: Home screen with status and navigation"><img src="sorter/hmi-home-small.webp?v=924ff167" alt="Home screen with status and navigation" width="1272" height="791" loading="lazy" /></button>
+          <figcaption>Home screen with status and navigation</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="game-group">
+      <h2 class="game-title">Conveyor</h2>
+      <article class="board-card board-featured board-wide fade-up">
+        <div class="board-view fixed-view"><img src="cad/conveyor-1.webp?v=3edf84df" alt="Conveyor frame, 3D model" width="1400" height="856" loading="lazy" /></div>
+        <div class="board-info">
+          <h3 class="board-name">Built from slotted profile</h3>
+          <p class="board-desc">I designed the frame in Autodesk Fusion, with a NEMA 17 motor mount at one end and adjustable belt tension at the other.</p>
+          <div class="board-links"><a href="cad.html" class="about-link">See my CAD work <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+      </article>
+    </div>
+
+  <p class="game-note">Siemens, TIA Portal and Raspberry Pi are trademarks of their owners, who aren't involved in this project.</p>
+</section>
+
+<dialog class="viewer" aria-label="Picture viewer">
+  <img src="data:," alt="" />
+  <p class="viewer-caption"></p>
+  <button type="button" class="viewer-btn viewer-prev" aria-label="Previous picture"><i class="fas fa-chevron-left"></i></button>
+  <button type="button" class="viewer-btn viewer-next" aria-label="Next picture"><i class="fas fa-chevron-right"></i></button>
+  <button type="button" class="viewer-btn viewer-close" aria-label="Close"><i class="fas fa-xmark"></i></button>
+</dialog>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-copy">
+    © <span>2026 AccelSystems</span> — All rights reserved.
+  </div>
+  <div class="footer-links">
+    <a href="https://accelranger.accel-systems.xyz/accelsystems" target="_blank">AccelSystems</a>
+    <a href="mailto:support@accel-systems.xyz">Support</a>
+    <a href="https://github.com/AccelRanger" target="_blank">GitHub</a>
+  </div>
+</footer>
+
+<script>
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Picture viewer
+  const viewer = document.querySelector('.viewer');
+  const viewerImg = viewer.querySelector('img');
+  const shots = [...document.querySelectorAll('.shot button')];
+  let current = 0;
+
+  function show(i) {
+    current = (i + shots.length) % shots.length;
+    const caption = shots[current].querySelector('img').alt;
+    viewerImg.src = shots[current].dataset.full;
+    viewerImg.alt = caption;
+    viewer.querySelector('.viewer-caption').textContent = `${caption} (${current + 1} of ${shots.length})`;
+  }
+
+  shots.forEach((btn, i) => btn.addEventListener('click', () => { show(i); viewer.showModal(); }));
+  viewer.querySelector('.viewer-prev').addEventListener('click', () => show(current - 1));
+  viewer.querySelector('.viewer-next').addEventListener('click', () => show(current + 1));
+  viewer.querySelector('.viewer-close').addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', e => { if (e.target === viewer) viewer.close(); });
+  viewer.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
+  });
+</script>
+<script src="nav.js?v=42c22465"></script>
+</body>
+</html>
