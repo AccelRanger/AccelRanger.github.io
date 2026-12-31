@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="accelsystemsLOGO_BLACK.png">
+  <title>PCB Work — AccelRanger</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html#home" class="nav-logo">
+    <img src="accelsystemsLOGO_BLACK.png" alt="AccelSystems" />
+    <span class="nav-domain">accel-systems.xyz</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#company">Company</a></li>
+    <li><a href="pcbs.html" aria-current="page">PCBs</a></li>
+    <li><a href="index.html#skills">Skills</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+    <li>
+      <a href="https://github.com/AccelRanger" target="_blank" rel="noopener" class="nav-github">
+        <svg height="16" viewBox="0 0 16 16" width="16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<!-- BOARDS -->
+<section id="boards">
+  <a href="index.html" class="about-link board-back"><i class="fas fa-arrow-left"></i> Back to portfolio</a>
+  <h1 class="section-title">Boards I've<br />Designed</h1>
+
+  <div class="boards-grid">
+    <article class="board-card board-featured fade-up">
+      <div class="board-view">
+        <img src="boards/asfalt-rev2-top.webp" data-top="boards/asfalt-rev2-top.webp" data-bottom="boards/asfalt-rev2-bottom.webp" data-name="ASFALT Rev 2" alt="ASFALT Rev 2 circuit board, top side" width="943" height="1100" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom side of ASFALT Rev 2">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Line-following robot</div>
+        <h2 class="board-name">ASFALT Rev 2</h2>
+        <p class="board-desc">All of the robot's electronics on one board, from line sensing to motor drive. Ten reflective sensors along the front edge read the line, four infrared pairs watch for obstacles, and headers take an OLED and two of my time-of-flight sensors.</p>
+        <dl class="board-specs">
+          <div><dt>MCU</dt><dd>STM32H7B0, LQFP-100</dd></div>
+          <div><dt>Motor driver</dt><dd>DRV8833</dd></div>
+          <div><dt>Line sensors</dt><dd>10 × QRE1113</dd></div>
+          <div><dt>Power in</dt><dd>XT30</dd></div>
+          <div><dt>Size</dt><dd>75 × 87.5 mm, 2 layers</dd></div>
+        </dl>
+        <div class="board-links">
+          <a href="https://github.com/AccelRanger/AS-LNF-Rev2" target="_blank" rel="noopener" class="about-link">Design files <i class="fas fa-arrow-right"></i></a>
+          <a href="https://github.com/AccelRanger/line-follower-simulator" target="_blank" rel="noopener" class="about-link">Simulator &amp; firmware <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view">
+        <img src="boards/asfalt-v1-top.webp" data-top="boards/asfalt-v1-top.webp" data-bottom="boards/asfalt-v1-bottom.webp" data-name="ASFALT" alt="ASFALT circuit board, top side" width="1092" height="1100" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom side of ASFALT">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Line-following robot, before Rev 2</div>
+        <h2 class="board-name">ASFALT</h2>
+        <p class="board-desc">The main board of the earlier robot, built around an Arduino Nano. Four menu buttons share a single analog pin, and headers take the line sensor, an ultrasonic sensor and an I²C display.</p>
+        <dl class="board-specs">
+          <div><dt>MCU</dt><dd>Arduino Nano</dd></div>
+          <div><dt>Motor driver</dt><dd>DRV8833</dd></div>
+          <div><dt>Size</dt><dd>99 × 100 mm, 2 layers</dd></div>
+        </dl>
+        <div class="board-links">
+          <a href="https://github.com/AccelRanger/ASFALT" target="_blank" rel="noopener" class="about-link">Design files <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view">
+        <img src="boards/line-sensor-top.webp" data-top="boards/line-sensor-top.webp" data-bottom="boards/line-sensor-bottom.webp" data-name="16-Channel Line Sensor" alt="16-Channel Line Sensor circuit board, top side" width="1146" height="1100" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom side of 16-Channel Line Sensor">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Sensor array for ASFALT, v2</div>
+        <h2 class="board-name">16-Channel Line Sensor</h2>
+        <p class="board-desc">Sixteen infrared sensors in a U shape, so the robot sees corners coming from the side as well as ahead. A multiplexer feeds them all through one output and four address lines.</p>
+        <dl class="board-specs">
+          <div><dt>Sensors</dt><dd>16 × TCRT5000</dd></div>
+          <div><dt>Multiplexer</dt><dd>CD74HC4067</dd></div>
+          <div><dt>Size</dt><dd>97 × 93 mm, 2 layers</dd></div>
+        </dl>
+        <div class="board-links">
+          <a href="https://github.com/AccelRanger/ASFALT/tree/HEAD/src/PCB/LNF_SENSOR_V2" target="_blank" rel="noopener" class="about-link">Design files <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </article>
+    <article class="board-card board-featured board-wide fade-up">
+      <div class="board-view">
+        <img src="boards/esc-30a-top.webp" data-top="boards/esc-30a-top.webp" data-bottom="boards/esc-30a-bottom.webp" data-name="30 A Drone ESC" alt="30 A Drone ESC circuit board, top side" width="1200" height="741" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom side of 30 A Drone ESC">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Brushless motor controller, Rev 0.2</div>
+        <h2 class="board-name">30 A Drone ESC</h2>
+        <p class="board-desc">A speed controller for 2S to 4S drones, designed to run the open-source AM32 firmware. Six MOSFETs drive the motor, and a shunt in the battery return measures current.</p>
+        <dl class="board-specs">
+          <div><dt>MCU</dt><dd>STM32F051</dd></div>
+          <div><dt>MOSFETs</dt><dd>6 × CSD18512Q5B</dd></div>
+          <div><dt>Gate drivers</dt><dd>3 × MIC4604</dd></div>
+          <div><dt>Target current</dt><dd>30 A continuous</dd></div>
+          <div><dt>Size</dt><dd>58 × 36 mm, 4 layers</dd></div>
+          <div><dt>Status</dt><dd>Layout done, not built yet</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view">
+        <img src="boards/macropad-top.webp" data-top="boards/macropad-top.webp" data-bottom="boards/macropad-bottom.webp" data-name="Macropad v1" alt="Macropad v1 circuit board, top side" width="939" height="1100" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom side of Macropad v1">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">USB-C input device</div>
+        <h2 class="board-name">Macropad v1</h2>
+        <p class="board-desc">Nine Cherry MX keys on a diode matrix. The board reports which key was pressed, and a desktop app turns it into whatever shortcut the active preset says.</p>
+        <dl class="board-specs">
+          <div><dt>MCU</dt><dd>ESP32-C6-MINI-1</dd></div>
+          <div><dt>Keys</dt><dd>3 × 3 Cherry MX</dd></div>
+          <div><dt>Size</dt><dd>60 × 70 mm, 2 layers</dd></div>
+        </dl>
+        <div class="board-links">
+          <a href="https://github.com/AccelRanger/macropad" target="_blank" rel="noopener" class="about-link">Design files, firmware &amp; app <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view">
+        <img src="boards/heater-regulator-top.webp" data-top="boards/heater-regulator-top.webp" data-bottom="boards/heater-regulator-bottom.webp" data-name="Heater Regulator v1" alt="Heater Regulator v1 circuit board, top side" width="1200" height="982" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom side of Heater Regulator v1">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Mug warmer control</div>
+        <h2 class="board-name">Heater Regulator v1</h2>
+        <p class="board-desc">Holds a 24 V mug heater at temperature with no microcontroller. A comparator checks a thermistor against a trimmer setpoint and switches the heater through a MOSFET. A second comparator cuts the heat if the thermistor comes unplugged.</p>
+        <dl class="board-specs">
+          <div><dt>Control</dt><dd>LM393 comparator</dd></div>
+          <div><dt>Switch</dt><dd>IRLML0060 MOSFET</dd></div>
+          <div><dt>Input</dt><dd>24 V, 2 A fuse</dd></div>
+          <div><dt>Size</dt><dd>55 × 45 mm, 2 layers</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view">
+        <img src="boards/tof-sensor-top.webp" data-top="boards/tof-sensor-top.webp" data-bottom="boards/tof-sensor-bottom.webp" data-name="Time-of-Flight Sensor" alt="Time-of-Flight Sensor circuit board, top side" width="1200" height="764" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom side of Time-of-Flight Sensor">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Distance sensor module, Rev 1.1</div>
+        <h2 class="board-name">Time-of-Flight Sensor</h2>
+        <p class="board-desc">A laser distance sensor breakout with its own 2.8 V regulator and I²C level shifting. It shares its seven-pin header with ASFALT Rev 2.</p>
+        <dl class="board-specs">
+          <div><dt>Sensor</dt><dd>VL53L1X</dd></div>
+          <div><dt>Interface</dt><dd>I²C, level shifted</dd></div>
+          <div><dt>Size</dt><dd>28 × 18 mm, 2 layers</dd></div>
+        </dl>
+        <div class="board-links">
+          <a href="https://github.com/AccelRanger/AS-LNF-Rev2/tree/HEAD/src/PCB/TOF" target="_blank" rel="noopener" class="about-link">Design files <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view">
+        <img src="boards/led-roulette-top.webp" data-top="boards/led-roulette-top.webp" data-bottom="boards/led-roulette-bottom.webp" data-name="LED Roulette" alt="LED Roulette circuit board, top side" width="1100" height="1100" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom side of LED Roulette">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Electronic game</div>
+        <h2 class="board-name">LED Roulette</h2>
+        <p class="board-desc">Sixteen LEDs in a ring stand in for the wheel, and one button stops the spin. Every LED has its own microcontroller pin, so there is no multiplexing.</p>
+        <dl class="board-specs">
+          <div><dt>MCU</dt><dd>ATtiny2313A, DIP-20</dd></div>
+          <div><dt>Display</dt><dd>16 × 5 mm LED</dd></div>
+          <div><dt>Size</dt><dd>77 × 77 mm, 2 layers</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-copy">
+    © <span>2026 AccelSystems</span> — All rights reserved.
+  </div>
+  <div class="footer-links">
+    <a href="https://accelranger.accel-systems.xyz/accelsystems" target="_blank">AccelSystems</a>
+    <a href="mailto:support@accel-systems.xyz">Support</a>
+    <a href="https://github.com/AccelRanger" target="_blank">GitHub</a>
+  </div>
+</footer>
+
+<script>
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Flip boards between top and bottom side
+  document.querySelectorAll('.board-flip').forEach(btn => {
+    const img = btn.parentElement.querySelector('img');
+    let side = 'top';
+    btn.addEventListener('click', () => {
+      const other = side;
+      side = side === 'top' ? 'bottom' : 'top';
+      img.src = img.dataset[side];
+      img.alt = `${img.dataset.name} circuit board, ${side} side`;
+      btn.textContent = `Show ${other}`;
+      btn.setAttribute('aria-label', `Show ${other} side of ${img.dataset.name}`);
+    });
+  });
+</script>
+</body>
+</html>
