@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="accelsystemsLOGO_BLACK.png">
   <title>PCB Work — AccelRanger</title>
-  <meta name="description" content="Nine circuit boards designed in KiCad, including line-following robots, a drone motor controller and a macropad." />
+  <meta name="description" content="Ten circuit boards designed in KiCad, including line-following robots, a drone motor controller and a macropad." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="AccelRanger" />
   <meta property="og:title" content="PCB Work — AccelRanger" />
-  <meta property="og:description" content="Nine circuit boards designed in KiCad, including line-following robots, a drone motor controller and a macropad." />
+  <meta property="og:description" content="Ten circuit boards designed in KiCad, including line-following robots, a drone motor controller and a macropad." />
   <meta property="og:url" content="https://accelranger.accel-systems.xyz/pcbs.html" />
   <meta property="og:image" content="https://accelranger.accel-systems.xyz/social/pcbs.jpg?v=e4e8d657" />
   <meta property="og:image:width" content="1200" />
@@ -74,6 +74,31 @@
         <div class="board-links">
           <a href="https://github.com/AccelRanger/AS-LNF-Rev2" target="_blank" rel="noopener" class="about-link">Design files <i class="fas fa-arrow-right"></i></a>
           <a href="https://github.com/AccelRanger/line-follower-simulator" target="_blank" rel="noopener" class="about-link">Simulator &amp; firmware <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </article>
+    <article class="board-card board-featured board-wide fade-up">
+      <div class="board-view">
+        <img src="boards/io-module-top.webp" data-top="boards/io-module-top.webp" data-bottom="boards/io-module-bottom.webp" data-name="24 V I/O Module" alt="24 V I/O Module circuit board, top side" width="1158" height="1100" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom side of 24 V I/O Module">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Industrial automation, Rev 1</div>
+        <h2 class="board-name">24 V I/O Module</h2>
+        <p class="board-desc">Connects 24 V sensors and actuators to a network. It reads eight inputs, such as light barriers and limit switches, and switches eight outputs, such as valves and signal lamps.</p>
+        <p class="board-desc">It's meant for small machines like my package sorter. The idea is to put one board next to the conveyor and run a single network cable to the PLC, instead of a wire for every sensor. The USB port is there for a barcode scanner.</p>
+        <p class="board-desc">An isolation barrier splits the board in two, to keep faults on the 24 V side away from the processor and network. The supply input has a fuse, surge protection and reverse-polarity protection, and every input and output has its own LED.</p>
+        <dl class="board-specs">
+          <div><dt>Processor</dt><dd>STM32F446</dd></div>
+          <div><dt>Inputs</dt><dd>8 × 24 V, isolated (ISO1212)</dd></div>
+          <div><dt>Outputs</dt><dd>8 × 24 V, isolated (ISO8200AQ)</dd></div>
+          <div><dt>Connections</dt><dd>Ethernet (W5500), USB</dd></div>
+          <div><dt>Isolation gap</dt><dd>3.2 mm minimum</dd></div>
+          <div><dt>Size</dt><dd>100 × 95 mm, 4 layers</dd></div>
+          <div><dt>Status</dt><dd>Layout done, not built yet</dd></div>
+        </dl>
+        <div class="board-links">
+          <a href="package-sorter.html" class="about-link">See the package sorter <i class="fas fa-arrow-right"></i></a>
         </div>
       </div>
     </article>
