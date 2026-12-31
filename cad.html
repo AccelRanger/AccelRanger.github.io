@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css?v=f94734dc" />
+  <link rel="stylesheet" href="styles.css?v=22ec8b3d" />
 </head>
 <body>
 
@@ -91,9 +91,9 @@
       </div>
     </article>
     <article class="board-card board-featured board-wide fade-up">
-      <div class="board-view">
-        <img src="cad/conveyor-1.webp?v=ffb947fa" data-other="cad/conveyor-2.webp?v=ccf2654e" data-label="Show first view" alt="Conveyor Frame, 3D model" width="1400" height="856" loading="lazy" />
-        <button type="button" class="board-flip" aria-label="Show end: Conveyor Frame">Show end</button>
+      <div class="board-view fixed-view">
+        <img src="cad/conveyor-1.webp?v=3edf84df" data-views="cad/conveyor-1.webp?v=3edf84df|cad/conveyor-2.webp?v=d9966b8b|cad/conveyor-3.webp?v=242079d9|cad/conveyor-4.webp?v=6e867cca|cad/conveyor-5.webp?v=8b2bf6be|cad/conveyor-6.webp?v=38c515f3" alt="Conveyor Frame, 3D model" width="1400" height="856" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Next view: Conveyor Frame">Next view (1/6)</button>
       </div>
       <div class="board-info">
         <div class="board-kind">Package sorter</div>
@@ -139,8 +139,39 @@
         <div class="board-links"><a href="pcbs.html" class="about-link">See the circuit board <i class="fas fa-arrow-right"></i></a></div>
       </div>
     </article>
-    <article class="board-card board-featured board-wide fade-up">
+    <article class="board-card fade-up">
       <div class="board-view">
+        <img src="cad/line-follower-v3-1.webp?v=9f16bdde" data-other="cad/line-follower-v3-2.webp?v=8b8c4564" data-label="Show first view" alt="Line Follower V3 Chassis, 3D model" width="1000" height="577" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom: Line Follower V3 Chassis">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Line-following robot, before Rev 2</div>
+        <h2 class="board-name">Line Follower V3 Chassis</h2>
+        <p class="board-desc">A printed chassis from before the circuit board became the robot's body. Brackets at the rear hold the motors, and a separate arm carries the sensors out in front.</p>
+        <dl class="board-specs">
+          <div><dt>Saved versions</dt><dd>7</dd></div>
+          <div><dt>Size</dt><dd>130 × 193 × 23 mm</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view">
+        <img src="cad/rpd-model-1.webp?v=5638504f" data-other="cad/rpd-model-2.webp?v=a06cb227" data-label="Show first view" alt="Doppelmayr RPD Model, 3D model" width="1000" height="681" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom: Doppelmayr RPD Model">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Display model</div>
+        <h2 class="board-name">Doppelmayr RPD Model</h2>
+        <p class="board-desc">A decorative two-part model of the rope position sensor used on Doppelmayr ski lifts. The same device appears in my game.</p>
+        <dl class="board-specs">
+          <div><dt>Parts</dt><dd>Cover and base</dd></div>
+          <div><dt>Size</dt><dd>90 × 50 × 35 mm</dd></div>
+        </dl>
+        <div class="board-links"><a href="games.html" class="about-link">See my game work <i class="fas fa-arrow-right"></i></a></div>
+      </div>
+    </article>
+    <article class="board-card board-featured board-wide fade-up">
+      <div class="board-view fixed-view">
         <img src="cad/rittal-spacers-1.webp?v=2a04050e" data-other="cad/rittal-spacers-2.webp?v=b7ce28cf" data-label="Show first view" alt="Rittal Block Spacers, 3D model" width="604" height="545" loading="lazy" />
         <button type="button" class="board-flip" aria-label="Show underside: Rittal Block Spacers">Show underside</button>
       </div>
@@ -273,14 +304,44 @@
     </article>
     <article class="board-card fade-up">
       <div class="board-view">
-        <img src="cad/anti-fog-1.webp?v=a34a61dd" alt="Airsoft Anti-Fog Unit, 3D model" width="1000" height="690" loading="lazy" />
+        <img src="cad/anti-fog-unit-1.webp?v=c04b6904" data-other="cad/anti-fog-unit-2.webp?v=59d932c1" data-label="Show first view" alt="AccelSystems Anti-Fog Unit, 3D model" width="1000" height="752" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show inside: AccelSystems Anti-Fog Unit">Show inside</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Airsoft</div>
+        <h2 class="board-name">AccelSystems Anti-Fog Unit</h2>
+        <p class="board-desc">Housing for a unit that keeps airsoft goggles from fogging up. It has a vented lid, hose connectors on the side and compartments inside for the electronics.</p>
+        <dl class="board-specs">
+          <div><dt>Parts</dt><dd>Case and lid</dd></div>
+          <div><dt>Size</dt><dd>85 × 86 × 33 mm</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view">
+        <img src="cad/anti-fog-1.webp?v=a34a61dd" alt="Slim Anti-Fog Case, 3D model" width="1000" height="690" loading="lazy" />
       </div>
       <div class="board-info">
         <div class="board-kind">Enclosure</div>
-        <h2 class="board-name">Airsoft Anti-Fog Unit</h2>
-        <p class="board-desc">A slim two-part case for an anti-fog unit, with openings for the switch and connectors.</p>
+        <h2 class="board-name">Slim Anti-Fog Case</h2>
+        <p class="board-desc">A flatter two-part case for an anti-fog unit, with openings for the switch and connectors.</p>
         <dl class="board-specs">
           <div><dt>Size</dt><dd>145 × 70 × 21 mm</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view">
+        <img src="cad/phone-holder-1.webp?v=f1d6e98c" data-other="cad/phone-holder-2.webp?v=8d7d3474" data-label="Show first view" alt="Bedside Phone Holder, 3D model" width="1000" height="679" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show back: Bedside Phone Holder">Show back</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Everyday</div>
+        <h2 class="board-name">Bedside Phone Holder</h2>
+        <p class="board-desc">Screws to the side of a bed and holds a phone. A slot in the bottom lets the charging cable through, and the honeycomb back saves material.</p>
+        <dl class="board-specs">
+          <div><dt>Mounting</dt><dd>2 screws</dd></div>
+          <div><dt>Size</dt><dd>85 × 125 × 18 mm</dd></div>
         </dl>
       </div>
     </article>
@@ -300,7 +361,7 @@
     </article>
   </div>
 
-  <p class="game-note">Modelled in Autodesk Fusion. Standard parts such as motors, key switches and electronic components are library models. Prinoth, Rittal, Domat, Kia, Siemens and 100% are trademarks of their owners, who aren't involved in these projects.</p>
+  <p class="game-note">Modelled in Autodesk Fusion. Standard parts such as motors, key switches and electronic components are library models. Prinoth, Doppelmayr, Rittal, Domat, Kia, Siemens and 100% are trademarks of their owners, who aren't involved in these projects.</p>
 </section>
 
 <!-- FOOTER -->
@@ -325,9 +386,19 @@
 
   document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 
-  // Switch between two angles
+  // Switch between views
   document.querySelectorAll('.board-flip').forEach(btn => {
     const img = btn.parentElement.querySelector('img');
+    if (img.dataset.views) {
+      const views = img.dataset.views.split('|');
+      let current = 0;
+      btn.addEventListener('click', () => {
+        current = (current + 1) % views.length;
+        img.src = views[current];
+        btn.textContent = `Next view (${current + 1}/${views.length})`;
+      });
+      return;
+    }
     btn.addEventListener('click', () => {
       const next = img.dataset.other;
       img.dataset.other = img.getAttribute('src');
