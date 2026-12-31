@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="accelsystemsLOGO_BLACK.png">
   <title>PCB Work — AccelRanger</title>
-  <meta name="description" content="Eight circuit boards designed in KiCad, including line-following robots, a drone motor controller and a macropad." />
+  <meta name="description" content="Nine circuit boards designed in KiCad, including line-following robots, a drone motor controller and a macropad." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="AccelRanger" />
   <meta property="og:title" content="PCB Work — AccelRanger" />
-  <meta property="og:description" content="Eight circuit boards designed in KiCad, including line-following robots, a drone motor controller and a macropad." />
+  <meta property="og:description" content="Nine circuit boards designed in KiCad, including line-following robots, a drone motor controller and a macropad." />
   <meta property="og:url" content="https://accelranger.accel-systems.xyz/pcbs.html" />
   <meta property="og:image" content="https://accelranger.accel-systems.xyz/social/pcbs.jpg?v=e4e8d657" />
   <meta property="og:image:width" content="1200" />
@@ -167,6 +167,28 @@
           <div><dt>Switch</dt><dd>IRLML0060 MOSFET</dd></div>
           <div><dt>Input</dt><dd>24 V, 2 A fuse</dd></div>
           <div><dt>Size</dt><dd>55 × 45 mm, 2 layers</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card board-featured board-wide fade-up">
+      <div class="board-view">
+        <img src="boards/nixie-supply-top.webp" data-top="boards/nixie-supply-top.webp" data-bottom="boards/nixie-supply-bottom.webp" data-name="Nixie Tube Supply" alt="Nixie Tube Supply circuit board, top side" width="1400" height="758" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show bottom side of Nixie Tube Supply">Show bottom</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">High-voltage power supply, Rev 1</div>
+        <h2 class="board-name">Nixie Tube Supply</h2>
+        <p class="board-desc">Turns 12 V into 170 V for four nixie tubes, with a separate 5 V supply for the logic. All parts sit on the top side.</p>
+        <p class="board-desc">The high voltage comes from a boost converter. About 155,000 times a second, an inductor charges from the 12 V input and releases its energy at 170 V. The controller watches the output and adjusts the inductor current to hold it steady. In simulation, it holds 170 V at full load with about 0.2 V of ripple.</p>
+        <p class="board-desc">High-voltage copper keeps at least 1.25 mm from everything else. The input has a fuse and reverse-polarity protection, one pin switches the high voltage off, and a red LED shows when it's live.</p>
+        <dl class="board-specs">
+          <div><dt>High voltage</dt><dd>170 V, 30 mA target</dd></div>
+          <div><dt>Logic supply</dt><dd>5 V, 1 A target</dd></div>
+          <div><dt>Boost controller</dt><dd>TPS40210</dd></div>
+          <div><dt>MOSFET</dt><dd>IPD600N25N3G, 250 V</dd></div>
+          <div><dt>5 V regulator</dt><dd>AP63205</dd></div>
+          <div><dt>Size</dt><dd>48 × 26 mm, 2 layers</dd></div>
+          <div><dt>Status</dt><dd>Boost stage simulated, not built yet</dd></div>
         </dl>
       </div>
     </article>
