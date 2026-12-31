@@ -5,11 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="accelsystemsLOGO_BLACK.png">
   <title>PCB Work — AccelRanger</title>
+  <meta name="description" content="Eight circuit boards designed in KiCad, including line-following robots, a drone motor controller and a macropad." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AccelRanger" />
+  <meta property="og:title" content="PCB Work — AccelRanger" />
+  <meta property="og:description" content="Eight circuit boards designed in KiCad, including line-following robots, a drone motor controller and a macropad." />
+  <meta property="og:url" content="https://accelranger.accel-systems.xyz/pcbs.html" />
+  <meta property="og:image" content="https://accelranger.accel-systems.xyz/social/pcbs.jpg?v=e4e8d657" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#080808" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css?v=22ec8b3d" />
+  <link rel="stylesheet" href="styles.css?v=cf4e2735" />
 </head>
 <body>
 
@@ -19,7 +30,8 @@
     <img src="accelsystemsLOGO_BLACK.png" alt="AccelSystems" />
     <span class="nav-domain">accel-systems.xyz</span>
   </a>
-  <ul class="nav-links">
+  <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+  <ul class="nav-links" id="nav-links">
     <li><a href="index.html#about">About</a></li>
     <li><a href="index.html#company">Company</a></li>
     <li><a href="pcbs.html" aria-current="page">PCBs</a></li>
@@ -231,5 +243,6 @@
     });
   });
 </script>
+<script src="nav.js?v=42c22465"></script>
 </body>
 </html>
