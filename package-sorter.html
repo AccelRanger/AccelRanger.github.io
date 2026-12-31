@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css?v=0ea6506e" />
+  <link rel="stylesheet" href="styles.css?v=c4611cc5" />
 </head>
 <body>
 
@@ -72,7 +72,7 @@
       <div><dt>Languages</dt><dd>Ladder logic, Python</dd></div>
     </dl>
 
-    <div class="game-group">
+    <div class="game-group" id="modbus">
       <h2 class="game-title">From label to exit</h2>
       <div class="sorter-split fade-up">
         <div>
@@ -99,7 +99,7 @@ for i in range(0, len(s), 2):
       </div>
     </div>
 
-    <div class="game-group">
+    <div class="game-group" id="program">
       <h2 class="game-title">PLC program</h2>
       <p class="game-text">Each exit has a sensor. When a package reaches one, the PLC checks its code. If this is the right exit, the solenoid fires for 3 seconds. If not, the package's data moves to the next place in the queue, along with the package. Select any picture to enlarge it.</p>
       <div class="shot-row fade-up" style="--cols: 3.128fr">
@@ -126,7 +126,7 @@ for i in range(0, len(s), 2):
       </div>
     </div>
 
-    <div class="game-group">
+    <div class="game-group" id="hmi">
       <h2 class="game-title">Operator panel</h2>
       <p class="game-text">Screens for a 10-inch Siemens touch panel, connected to the PLC over PROFINET. They're shown in the TIA Portal editor, so live values appear as placeholders.</p>
       <div class="shot-row fade-up" style="--cols: 1.608fr 1.608fr">
