@@ -730,6 +730,21 @@
     .viewer-next { right: 18px; top: calc(50% - 22px); }
     .viewer-close { right: 18px; top: 14px; }
 
+    /* ── CAD ── */
+    #cad {
+      padding: 120px 48px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Light panel: most parts are dark and vanish on the page background */
+    .cad-view { background: #dcdcd8; }
+    .cad-subtitle { margin: 96px 0 32px; }
+    #cad .tools-grid .board-view { height: 300px; padding: 24px 24px 60px; }
+
+    .cad-teaser { gap: 12px; padding: 12px; }
+    .cad-teaser img { padding: 16px; background: #dcdcd8; }
+
     /* ── SKILLS ── */
     #skills {
       padding: 120px 48px;
@@ -1013,7 +1028,7 @@
     @media (max-width: 768px) {
       nav { padding: 0 24px; }
       .nav-links { display: none; }
-      #home, #about, #boards, #games, #skills, #contact { padding: 100px 24px 60px; }
+      #home, #about, #boards, #cad, #games, #skills, #contact { padding: 100px 24px 60px; }
       #company { padding: 80px 24px; }
       .about-grid, .company-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
       .company-logo-wrap { min-width: unset; }
@@ -1025,7 +1040,7 @@
       .board-wide .board-view { min-height: 0; }
       .pcb-teaser { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 24px; }
       .pcb-teaser img { height: 130px; }
-      .game-teaser { padding: 12px; }
+      .game-teaser, .cad-teaser { padding: 12px; }
       #games .section-title { font-size: clamp(22px, 7.6vw, 48px); }
       .game-lead { margin-top: -36px; }
       .game-group { margin-top: 64px; }

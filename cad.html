@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="accelsystemsLOGO_BLACK.png">
+  <title>CAD Work — AccelRanger</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html#home" class="nav-logo">
+    <img src="accelsystemsLOGO_BLACK.png" alt="AccelSystems" />
+    <span class="nav-domain">accel-systems.xyz</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#company">Company</a></li>
+    <li><a href="pcbs.html">PCBs</a></li>
+    <li><a href="cad.html" aria-current="page">CAD</a></li>
+    <li><a href="games.html">Games</a></li>
+    <li><a href="index.html#skills">Skills</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+    <li>
+      <a href="https://github.com/AccelRanger" target="_blank" rel="noopener" class="nav-github">
+        <svg height="16" viewBox="0 0 16 16" width="16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<!-- CAD -->
+<section id="cad">
+  <a href="index.html" class="about-link board-back"><i class="fas fa-arrow-left"></i> Back to portfolio</a>
+  <h1 class="section-title">Parts I've<br />Designed</h1>
+
+  <div class="boards-grid">
+    <article class="board-card board-featured board-wide fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/groomer-console-1.webp" data-other="cad/groomer-console-2.webp" alt="Snow Groomer Console, 3D model" width="1263" height="1022" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show another angle of Snow Groomer Console">Other angle</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Control console</div>
+        <h2 class="board-name">Snow Groomer Console</h2>
+        <p class="board-desc">A driver's console in the style of a Prinoth snow groomer, modelled down to the electronics inside. The joystick tilts on a two-axis gimbal with magnetic angle sensing, and its grip has its own small I/O board. Twin drive levers sit on a separate pedestal.</p>
+        <dl class="board-specs">
+          <div><dt>Keypad</dt><dd>40 keys</dd></div>
+          <div><dt>Joystick grip</dt><dd>5 buttons, 5 rockers, 2 thumbsticks</dd></div>
+          <div><dt>Angle sensing</dt><dd>AS5600 magnetic sensor</dd></div>
+          <div><dt>Components</dt><dd>79</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/asfalt-assembly-1.webp" data-other="cad/asfalt-assembly-2.webp" alt="ASFALT Rev 2 Assembly, 3D model" width="1000" height="587" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show another angle of ASFALT Rev 2 Assembly">Other angle</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Line-following robot</div>
+        <h2 class="board-name">ASFALT Rev 2 Assembly</h2>
+        <p class="board-desc">The complete robot, with the circuit board doubling as the chassis. I designed the clamps that hold the motors, the two-part wheels and the cover that protects the line sensors.</p>
+        <dl class="board-specs">
+          <div><dt>Wheels</dt><dd>PLA hub, TPU tyre</dd></div>
+          <div><dt>Size</dt><dd>113 × 94 × 32 mm</dd></div>
+        </dl>
+        <div class="board-links"><a href="pcbs.html" class="about-link">See the circuit board <i class="fas fa-arrow-right"></i></a></div>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/gripper-1.webp" data-other="cad/gripper-2.webp" alt="Robot Gripper, 3D model" width="1000" height="705" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show another angle of Robot Gripper">Other angle</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Robotic arm</div>
+        <h2 class="board-name">Robot Gripper</h2>
+        <p class="board-desc">Two long jaws driven by a pair of servos. Meshing gears keep both sides moving together, and the linkage guides the jaws as they close.</p>
+        <dl class="board-specs">
+          <div><dt>Drive</dt><dd>2 servos</dd></div>
+          <div><dt>Size</dt><dd>223 × 278 × 63 mm</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card board-featured board-wide fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/conveyor-1.webp" data-other="cad/conveyor-2.webp" alt="Conveyor Frame, 3D model" width="1400" height="856" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show another angle of Conveyor Frame">Other angle</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Package sorter</div>
+        <h2 class="board-name">Conveyor Frame</h2>
+        <p class="board-desc">The frame for a package-sorting conveyor, built from slotted profile. Adjustable blocks at one end set the belt tension, and a bracket at the other holds the motor.</p>
+        <dl class="board-specs">
+          <div><dt>Frame</dt><dd>20 × 20 mm profile</dd></div>
+          <div><dt>Motor mount</dt><dd>NEMA 17</dd></div>
+          <div><dt>Length</dt><dd>1.11 m</dd></div>
+          <div><dt>Saved versions</dt><dd>15</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/macropad-case-1.webp" data-other="cad/macropad-case-2.webp" alt="Macropad Case, 3D model" width="1000" height="697" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show another angle of Macropad Case">Other angle</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Enclosure</div>
+        <h2 class="board-name">Macropad Case</h2>
+        <p class="board-desc">A two-part case modelled around the finished circuit board, with its switches and USB-C port in place to check the fit.</p>
+        <dl class="board-specs">
+          <div><dt>Switches</dt><dd>9</dd></div>
+          <div><dt>Size</dt><dd>66 × 76 × 23 mm</dd></div>
+        </dl>
+        <div class="board-links"><a href="pcbs.html" class="about-link">See the circuit board <i class="fas fa-arrow-right"></i></a></div>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/wheel-mould-1.webp" data-other="cad/wheel-mould-2.webp" alt="Silicone Wheel Mould, 3D model" width="902" height="1000" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show another angle of Silicone Wheel Mould">Other angle</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Casting</div>
+        <h2 class="board-name">Silicone Wheel Mould</h2>
+        <p class="board-desc">Casts a silicone tyre straight onto a printed wheel hub. Slots in the hub lock the silicone in place, and the mould is thin enough to break away afterwards.</p>
+        <dl class="board-specs">
+          <div><dt>Parts</dt><dd>Hub, mould, cast tyre</dd></div>
+          <div><dt>Size</dt><dd>34 mm across, 22 mm tall</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+
+  <h2 class="game-title cad-subtitle">Smaller parts</h2>
+  <div class="boards-grid tools-grid">
+    <article class="board-card fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/line-sensor-shield-1.webp" data-other="cad/line-sensor-shield-2.webp" alt="Line Sensor Shield, 3D model" width="1000" height="669" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show another angle of Line Sensor Shield">Other angle</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Line-following robot</div>
+        <h3 class="board-name">Line Sensor Shield</h3>
+        <p class="board-desc">Gives each of the 16 sensors its own compartment, so light from one doesn't reach the next.</p>
+        <dl class="board-specs">
+          <div><dt>Size</dt><dd>103 × 96 × 17 mm</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/gripper-adapter-1.webp" data-other="cad/gripper-adapter-2.webp" alt="Gripper Adapter, 3D model" width="1000" height="846" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show another angle of Gripper Adapter">Other angle</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Robotic arm</div>
+        <h3 class="board-name">Gripper Adapter</h3>
+        <p class="board-desc">Joins the gripper to the arm, with a four-hole mounting plate and cross holes for pins.</p>
+        <dl class="board-specs">
+          <div><dt>Size</dt><dd>46 × 45 × 28 mm</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/psu-enclosure-1.webp" data-other="cad/psu-enclosure-2.webp" alt="24 V Supply Enclosure, 3D model" width="991" height="1000" loading="lazy" />
+        <button type="button" class="board-flip" aria-label="Show another angle of 24 V Supply Enclosure">Other angle</button>
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Enclosure</div>
+        <h3 class="board-name">24 V Supply Enclosure</h3>
+        <p class="board-desc">A case for a Siemens 24 V power supply, with a honeycomb lid for airflow and openings for the wiring.</p>
+        <dl class="board-specs">
+          <div><dt>Size</dt><dd>90 × 105 × 72 mm</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/plc-test-box-1.webp" alt="PLC Test Box, 3D model" width="1000" height="958" loading="lazy" />
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Automation</div>
+        <h3 class="board-name">PLC Test Box</h3>
+        <p class="board-desc">Holds a reset button and a manual/off/auto switch for testing PLC programs by hand.</p>
+        <dl class="board-specs">
+          <div><dt>Size</dt><dd>100 × 50 × 51 mm</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/helmet-mount-1.webp" alt="Helmet Camera Mount, 3D model" width="1000" height="658" loading="lazy" />
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Camera mount</div>
+        <h3 class="board-name">Helmet Camera Mount</h3>
+        <p class="board-desc">Shaped to follow the curve of a 100% Stratus helmet, with a standard action-camera hinge.</p>
+        <dl class="board-specs">
+          <div><dt>Size</dt><dd>40 × 68 × 18 mm</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="board-card fade-up">
+      <div class="board-view cad-view">
+        <img src="cad/anti-fog-1.webp" alt="Airsoft Anti-Fog Unit, 3D model" width="1000" height="690" loading="lazy" />
+      </div>
+      <div class="board-info">
+        <div class="board-kind">Enclosure</div>
+        <h3 class="board-name">Airsoft Anti-Fog Unit</h3>
+        <p class="board-desc">A slim two-part case for an anti-fog unit, with openings for the switch and connectors.</p>
+        <dl class="board-specs">
+          <div><dt>Size</dt><dd>145 × 70 × 21 mm</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+
+  <p class="game-note">Modelled in Autodesk Fusion. Standard parts such as motors, key switches and electronic components are library models. Prinoth, Siemens and 100% are trademarks of their owners, who aren't involved in these projects.</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-copy">
+    © <span>2026 AccelSystems</span> — All rights reserved.
+  </div>
+  <div class="footer-links">
+    <a href="https://accelranger.accel-systems.xyz/accelsystems" target="_blank">AccelSystems</a>
+    <a href="mailto:support@accel-systems.xyz">Support</a>
+    <a href="https://github.com/AccelRanger" target="_blank">GitHub</a>
+  </div>
+</footer>
+
+<script>
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Switch between two angles
+  document.querySelectorAll('.board-flip').forEach(btn => {
+    const img = btn.parentElement.querySelector('img');
+    btn.addEventListener('click', () => {
+      const next = img.dataset.other;
+      img.dataset.other = img.getAttribute('src');
+      img.src = next;
+    });
+  });
+</script>
+</body>
+</html>
