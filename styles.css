@@ -638,7 +638,7 @@
     }
 
     /* ── GAMES ── */
-    #games, #sorter {
+    #games, #sorter, #servers {
       padding: 120px 48px;
       max-width: 1200px;
       margin: 0 auto;
@@ -891,6 +891,7 @@
 
     .skill-more { margin-top: 24px; font-size: 13px; color: var(--text-dim); }
     .skill-more + .skill-more { margin-top: 8px; }
+    .skill-more a { color: var(--accent); }
     .skill-more strong { font-weight: 500; color: var(--text); }
 
     .skill-badge {
@@ -1112,7 +1113,7 @@
     /* ── MOBILE ── */
     @media (max-width: 768px) {
       nav { padding: 0 24px; }
-      #home, #about, #sorter, #boards, #cad, #games, #skills, #contact { padding: 100px 24px 60px; }
+      #home, #about, #sorter, #boards, #cad, #servers, #games, #skills, #contact { padding: 100px 24px 60px; }
       #company { padding: 80px 24px; }
       .about-grid, .company-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
       .contact-item > div { min-width: 0; overflow-wrap: anywhere; }
