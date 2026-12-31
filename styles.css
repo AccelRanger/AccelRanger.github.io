@@ -532,7 +532,7 @@
       object-fit: contain;
     }
 
-    .board-flip {
+    .board-flip, .board-full {
       position: absolute;
       right: 16px;
       bottom: 16px;
@@ -547,7 +547,9 @@
       transition: color 0.2s, border-color 0.2s;
     }
 
-    .board-flip:hover, .board-flip:focus-visible {
+    .board-full { line-height: normal; right: auto; left: 16px; text-decoration: none; }
+    .board-full[hidden] { display: none; }
+    .board-flip:hover, .board-flip:focus-visible, .board-full:hover, .board-full:focus-visible {
       color: var(--accent);
       border-color: var(--accent);
     }
